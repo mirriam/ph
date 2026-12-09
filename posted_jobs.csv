@@ -1,4 +1,44 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Junior Data & Automation Engineer,Full-time,"Required Skills
+Proficiency in at least one programming language, with ability to write, read, debug, and explain non-trivial code. Python preferred; another strong language acceptable with willingness to learn Python.
+Foundational SQL and data-handling knowledge; exposure to Power BI or comparable visualization tools beneficial.
+Familiarity with Git, documentation, testing, debugging, and collaborative engineering practices.
+Exposure to cloud platforms, scheduled jobs, integrations, DevOps, or AI-assisted development beneficial but not all mandatory.
+Analytical problem-solving, clear communication, accountability, willingness to learn, and early clarification of unclear requirements.
+Ability to demonstrate actual project outcomes rather than relying on a checklist of technologies.",Associate,"Muntinlupa, NCR, Philippines",Research,2026-12-09,,"Supports the operation, maintenance, reliability, and continuous improvement of existing data pipelines, integrations, reports, and automations. Initially works with guidance and code review to stabilize inherited systems, document procedures, and resolve routine issues. Progressively contributes to and owns new data engineering, reporting, and automation projects.
+Specific Responsibilities
+Complies with the SGS Code of Integrity and Professional Conduct and applicable information-security, data-privacy, QHSE, and HR requirements.
+Monitors and maintains scheduled data jobs, integrations, reporting processes, and automations; investigates failures and escalates appropriately.
+Writes, reads, tests, debugs, and maintains non-trivial code, preferably Python, following team conventions and review practices.
+Uses SQL to query, join, filter, and validate data and develop reliable reporting queries.
+Supports Power BI reports and dashboards, including source validation, measures, relationships, and trustworthy presentation of results.
+Documents workflows, runbooks, configuration, troubleshooting steps, and handoffs for consistent support.
+Performs incremental refactoring and process improvements while avoiding unreviewed major rewrites.
+Supports cloud-based jobs, storage, permissions, and small automations on approved platforms such as Azure under guidance.
+Applies basic DevOps practices including Git, release procedures, monitoring, logging, scheduling, alerts, and secure handling of secrets.
+Participates in scoping, building, testing, validating, deploying, and supporting new pipelines, reports, automations, or features.
+Uses AI-assisted tools responsibly where appropriate and verifies generated code and outputs.
+Communicates unclear requirements, defects, risks, delays, and support needs promptly; incorporates technical review feedback.
+Collaborates with the senior lead and business stakeholders to prioritize work and improve operational reliability.
+Profile
+Junior technical profile: bachelor’s degree in computer science, mathematics, engineering, or related quantitative field; approximately 0–3 years of relevant experience (including internships); or equivalent coursework, certifications, and demonstrated projects.
+At least one substantial technical project from professional, academic, internship, or personal work that the candidate can explain in depth.
+Ability to learn legacy systems and work with direction, code review, and structured technical feedback during onboarding.
+
+Required Skills
+Proficiency in at least one programming language, with ability to write, read, debug, and explain non-trivial code. Python preferred; another strong language acceptable with willingness to learn Python.
+Foundational SQL and data-handling knowledge; exposure to Power BI or comparable visualization tools beneficial.
+Familiarity with Git, documentation, testing, debugging, and collaborative engineering practices.
+Exposure to cloud platforms, scheduled jobs, integrations, DevOps, or AI-assisted development beneficial but not all mandatory.
+Analytical problem-solving, clear communication, accountability, willingness to learn, and early clarification of unclear requirements.
+Ability to demonstrate actual project outcomes rather than relying on a checklist of technologies.
+
+Required Skills
+Strong command of the English language (B2 as minimum), with good verbal- and written communication skills (grammar and composition).
+Proficiency in Microsoft Office Suite (Word, Excel, PowerPoint, and Outlook).
+Strong interpersonal skills and the ability to work both collaboratively and independently.
+Proven time management skills and meticulous attention to detail.
+Work arrangement of 3 months onsite, transitioning to a hybrid setup thereafter.",https://jobs.smartrecruiters.com/SGS/744000166084349-junior-data-automation-engineer?oga=true,,SGS,,Pharmaceuticals,,,,,"We are SGS – the world’s leading testing, inspection and certification company. We are recognized as the global benchmark for quality and integrity. Our 93,000 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.",https://jobs.smartrecruiters.com/SGS/744000166084349-junior-data-automation-engineer,,
 SGS GBS OPEN HOUSE | December 2026 TFS,Full-time,"Conformance Analyst – TCT
 PRIMARY RESPONSIBILITIES
 Ensures correct and timely Certificate of Conformity (CoC) issuance in relation to the productivity and quality targets of the Certification Center.
