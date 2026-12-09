@@ -3,10 +3,6 @@ on:
   schedule:
     - cron: '15 5,11,17,23 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/scraper.yml
 permissions:
   contents: write
 
@@ -34,12 +30,7 @@ jobs:
           WP_APP_PASSWORD:  ${{ secrets.WP_APP_PASSWORD }}
           WP_BASE_URL:      ${{ secrets.WP_BASE_URL }}
           INTERNAL_BOT_KEY: ${{ secrets.INTERNAL_BOT_KEY }}
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            python -c "import ph; ph.SEARCH_KEYWORDS=[]; ph.EMPLOYER_FEEDS=('SGS',); ph.craw()"
-          else
-            python ph.py
-          fi
+        run: python ph.py
       - name: Upload Excel output as artifact
         if: always()
         uses: actions/upload-artifact@v4
