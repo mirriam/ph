@@ -274,3 +274,63 @@ Infrastructure & PPP Consulting Officer,Full-time,Bachelor's Degree,,"National C
 동대문 디자인 플라자, 서울시청사, 인천국제공항을 비롯한 국내대표 건축물 뿐만 아니라 말레이시아 Petronas 타워, UAE Burj Khalifa 등 세계적 랜드마크를 건설하였고, 사우디 Riyadh Metro, 영국 Mersey Gateway 등 전 세계의 대형 인프라 건설에 참여하고 있습니다. 또한 사우디 Qurayyah와 Rabigh 2, 말레이시아 Prai, UAE 원전 등을 시공하면서 발전 플랜트 분야에서 글로벌 강자로 발돋움하고 있습니다. 
 삼성물산 건설부문은 현재의 위치에 만족하지 않고, 고객요구 이상의 품질·안전 수준에 도달하기 위해 기술력 및 프로젝트 역량 강화에 전사적 역량을 집중하고 있으며, 이를 통해 고부가 분야 위주로 사업구조를 고도화해 나가고 있습니다. 뿐만 아니라, 프로세스와 시스템 혁신을 통해 신뢰받는 건설사로 지속 성장해 나갈 것입니다.
 Phone: +82-2-2145-5114",https://ph.linkedin.com/jobs/view/infrastructure-ppp-consulting-officer-at-samsung-c-t-engineering-construction-4504432412,2027-03-26,
+Senior AI Analytics Engineer,Iba pa,Bachelor's Degree,3 - 5 Years,Quezon City,Staffing and Recruiting,2026-11-30,2027-03-26,"Senior AI Analytics Engineer Job Summary Our client is building an AI Native Intelligence platform that turns enterprise data into a conversational, agentic layer the business can query directly &mdash; and that continuously finds patterns, trends, and anomalies in that data on its own. The platform's architecture spans an AWS-native ingestion and extraction pipeline, a governed semantic layer and business knowledge graph, and an intelligence layer that answers questions in plain language and surfaces what's changing, instead of relying on static reports someone has to remember to check. We're looking for an Engineer, AI Native Analytics who wants to spend essentially all day writing code and shipping working systems &mdash; implementing the conversational AI, extraction pipelines, and pattern-detection capabilities that the Lead and Senior Director design. You'll take well-scoped pieces of the roadmap and turn them into deployed, tested, working features. If what excites you is being deep in an IDE, a notebook, or a terminal &mdash; debugging a flaky Step Functions execution, tightening a prompt until it stops hallucinating, or shaving latency off a retrieval call &mdash; this role is built for you. What You'll Do.
+
+• Write, test, and ship production code (Python and/or Type Script/Node. js) for the platform's extraction pipelines, Bedrock agent tools, and retrieval/analytics services.
+
+• Implement and iterate on Bedrock Agents, RAG pipelines (Knowledge Bases / Open Search), natural-language-to-SQL over Athena, and knowledge-graph queries (Neptune / Graph RAG) from designs handed off by the Lead.
+
+• Build and maintain the AWS extraction pipeline: Lambda functions, Step Functions state machines, Dynamo DB state tracking, and Bedrock Converse API calls that turn raw unstructured data into structured facts.
+
+• Write and refine prompts and structured-output schemas, iterating quickly against real examples until accuracy holds up.
+
+• Build and run evaluation scripts and golden test sets; when something fails, dig down to the specific prompt, retrieval, or data issue causing it.
+
+• Instrument, monitor, and troubleshoot production pipelines and agents &mdash; read the logs, trace the failure, fix the root cause, ship the fix.
+
+• Write unit and integration tests, participate in code review, and keep the codebase clean enough for someone else to pick up.
+
+• Look for opportunities to cut cost and latency (model tiering, caching, batching) without needing a reminder.
+
+• Pick up well-scoped chunks of the roadmap from the Lead and Senior Director and turn them into working, deployed features with minimal hand-holding. What You'll Bring Required
+
+• 3-6+ years of hands-on software or data engineering experience, writing and shipping production code &mdash; this is an execution-focused role, not primarily architecture, strategy, or people management.
+
+• Daily working proficiency in Python and/or Type Script/Node. js on real production systems.
+
+• Practical experience with core AWS services such as Lambda, Step Functions, S 3, and Dynamo DB.
+
+• Some hands-on exposure to building with LLMs &mdash; prompting, RAG, or agent/tool-calling patterns &mdash; even from personal projects or a previous role.
+
+• Comfort with SQL and basic data analysis (Athena, Redshift, or similar).
+
+• A genuine debugging mindset: comfortable reading logs, stack traces, and unfamiliar code to find the actual root cause rather than the first plausible one.
+
+• Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience. Preferred
+
+• Direct experience with Amazon Bedrock (Converse API, Knowledge Bases, Agents/Agent Core).
+
+• Experience with a vector database (Open Search Serverless or similar) or a graph database (Amazon Neptune).
+
+• Experience with Amazon Comprehend or other NLP/document-processing tooling.
+
+• Experience with CI/CD pipelines and infrastructure-as-code (AWS CDK, Terraform, or Cloud Formation).
+
+• Experience in insurance, financial services, or another regulated industry.",http://www.eclaro.com,https://www.linkedin.com/company/eclaro,ECLARO,https://media.licdn.com/dms/image/v2/C4D0BAQFAwhBV3KXS_Q/company-logo_200_200/company-logo_200_200/0/1630456986815/eclaro_logo?e=2147483647&v=beta&t=wkFT9BDHXoozziyhOjYUoRH4Du9cR4mpFijpponHFE0,Staffing and Recruiting,1999,Privately Held,http://www.eclaro.com,"New York, NY","ECLARO is an award-winning Talent Solutions firm headquartered in New York City and operating in the U.S., Canada, Ireland and the Philippines. We deliver best-in-class talent solutions through strategic staffing, custom outsourcing & dedicated offshore teams, and permanent placement for global clients ranging from innovative start-ups to Fortune 50 companies. Every client experience is bespoke, never one size fits all.
+
+Our passion is building long-term relationships, collaborating on creative solutions and solving unique challenges by providing the right people with the right expertise for every business. Giving back to our communities, supporting our employees and serving our clients are the inspiration for our philosophy: the Right People are the Answer.
+
+Strategic Staffing and Permanent Placement: ECLARO recruits and manages highly skilled technical and business professionals, allowing our clients to supplement their internal capabilities and staff. We offer recruiting for permanent placement as well as retained search of professionals and executives, delivering a superior selection of candidates to meet client needs. 
+
+Custom Outsourcing & Dedicated Offshore Teams: Through our three global services delivery centers in Metro Manila in the Philippines, ECLARO provides dedicated IT and business professionals for myriad industries. Our customized engagement model enables our clients to boost productivity with superior talent and lower costs while maintaining operational control. 
+
+Honors & Awards Include:
+Best of Staffing Talent and Client - 2020-Present (ClearlyRated)
+Global Outsourcing 100 (IAOP) 2021-Present
+Top 10 BPO (Outsource Accelerator)
+2023 OA Outsourcing Impact Award for Education
+Global Impact Sourcing Award (IAOP and Rockefeller Foundation)
+
+Visit ECLARO.COM to learn more.",https://ph.linkedin.com/jobs/view/senior-ai-analytics-engineer-at-eclaro-4472466874,2027-03-26,"₱120,000.00
+ -
+ ₱160,000.00"
